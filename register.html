@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - XWIN43</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="games/slot-machine/index.html">Slots</a>
+    <a href="games/roulette/roulette.html">Roleta</a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+<main>
+  <section class="login-page">
+    <div class="register-form">
+      <h2>Cadastro</h2>
+      <input type="text" placeholder="Nome" id="name">
+      <input type="email" placeholder="Email" id="email">
+      <input type="password" placeholder="Senha" id="pass">
+      <button onclick="register()">Cadastrar</button>
+      <p>Já tem conta? <a href="login.html">Login</a></p>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>© 2026 XWIN43. Todos os direitos reservados.</p>
+</footer>
+<script>
+  function register() {
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const pass = document.getElementById("pass").value;
+    if (name && email && pass) {
+      alert("Cadastro simulado! (sem BD real)");
+      localStorage.setItem("user", name);
+      window.location.href = "index.html";
+    } else {
+      alert("Preencha todos os campos!");
+    }
+  }
+</script>
+</body>
+</html>

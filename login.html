@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - XWIN43</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="games/slot-machine/index.html">Slots</a>
+    <a href="games/roulette/roulette.html">Roleta</a>
+    <a href="register.html">Cadastro</a>
+  </nav>
+</header>
+<main>
+  <section class="login-page">
+    <div class="login-form">
+      <h2>Login</h2>
+      <input type="text" placeholder="Usuário" id="user">
+      <input type="password" placeholder="Senha" id="pass">
+      <button onclick="login()">Entrar</button>
+      <p>Não tem conta? <a href="register.html">Cadastre-se</a></p>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>© 2026 XWIN43. Todos os direitos reservados.</p>
+</footer>
+<script>
+  function login() {
+    const user = document.getElementById("user").value;
+    const pass = document.getElementById("pass").value;
+    if (user && pass) {
+      alert("Login simulado realizado! (sem BD real)");
+      localStorage.setItem("user", user);
+      window.location.href = "index.html";
+    } else {
+      alert("Preencha os campos!");
+    }
+  }
+</script>
+</body>
+</html>
